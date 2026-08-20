@@ -79,31 +79,35 @@ Healthcare cost barriers generally decreased as income increased.
 
 Examples from the analysis:
 
-- Less than $10,000: approximately 16.69%
-- $10,000–$14,999: approximately 18.25%
-- $15,000–$19,999: approximately 17.27%
-- $75,000–$99,999: approximately 4.45%
-- $100,000+: approximately 3.27%
+- Less than $10,000: 24.69%
+- $10,000–$14,999: 16.81%
+- $15,000–$19,999: 18.38%
+- $75,000–$99,999: 6.57%
+- $200,000 or more: 1.97%
 
 The results demonstrate a substantial socioeconomic disparity in healthcare affordability.
 
 ### Healthcare Cost Barrier by Race/Ethnicity
 
 The analysis also identified differences across racial and ethnic groups:
-
-- Hispanic: approximately 20.71%
-- Multiracial, non-Hispanic: approximately 14.38%
-- Black, non-Hispanic: approximately 12.27%
-- Other race, non-Hispanic: approximately 11.11%
-- White, non-Hispanic: approximately 7.13%
+- Hispanic: 20.81%
+- Multiracial, non-Hispanic: 14.47%
+- Black, non-Hispanic: 12.33%
+- Other race, non-Hispanic: 11.19%
+- White, non-Hispanic: 7.15%
 
 Hispanic respondents showed the highest reported healthcare cost barrier among the analyzed groups.
 
 ### Diabetes Prevalence by Race/Ethnicity
 
 Diabetes prevalence also varied across racial and ethnic groups.
+- Black, non-Hispanic: 20.40%
+- Other race, non-Hispanic: 14.83%
+- White, non-Hispanic: 14.15%
+- Multiracial, non-Hispanic: 13.43%
+- Hispanic: 13.38%
 
-Black, non-Hispanic respondents showed the highest prevalence at approximately 20.33%, while the other analyzed groups showed lower rates.
+Black, non-Hispanic respondents showed the highest diabetes prevalence among the racial and ethnic groups analyzed, at approximately 20.40%.
 
 ## Tableau Dashboard
 ![BRFSS 2024 Healthcare Access and Equity Dashboard](images/brfss_healthcare_equity_dashboard.png)
