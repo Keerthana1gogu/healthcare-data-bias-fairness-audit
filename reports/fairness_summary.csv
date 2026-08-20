@@ -1,0 +1,9 @@
+Indicator,Highest_Group,Highest_Value,Lowest_Group,Lowest_Value
+Medical Cost Barrier,Hispanic,20.81,"White, non-Hispanic",7.15
+Fair/Poor General Health,"$10,000-$14,999 income",48.63,"$200,000 or more income",5.48
+Routine Checkup Within Past Year,"Black, non-Hispanic",86.66,Hispanic,71.91
+Exercise Participation,"Multiracial, non-Hispanic",79.47,Hispanic,68.91
+Smoking History,"Multiracial, non-Hispanic",44.23,Hispanic,27.52
+Mean BMI,"Black, non-Hispanic",30.1,"Other race, non-Hispanic",27.36
+Mean Mentally Unhealthy Days,"Multiracial, non-Hispanic",6.76,"White, non-Hispanic",4.26
+Mean Physically Unhealthy Days,"Multiracial, non-Hispanic",5.86,"Other race, non-Hispanic",4.14
